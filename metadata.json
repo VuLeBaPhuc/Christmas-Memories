@@ -1,0 +1,8 @@
+{
+  "name": "Ký Ức Giáng Sinh",
+  "description": "Album ảnh Giáng sinh ấm áp với những khung ảnh kỷ niệm phóng to kèm lời chúc ý nghĩa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
